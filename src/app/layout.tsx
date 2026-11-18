@@ -40,14 +40,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }
           
           html, body {
-  width: 100%;
-  min-height: 100dvh;
-  overflow-x: hidden;
-  overflow-y: auto;
-  margin: 0;
-  padding: 0;
-  background-color: #0b101a;
-}
+            width: 100%;
+            min-height: 100dvh;
+            overflow-x: hidden;
+            overflow-y: auto;
+            margin: 0;
+            padding: 0;
+            background-color: #0b101a;
+          }
           /* 增强电视遥控器聚焦时的可视高亮提示 */
           a:focus, button:focus, [tabindex]:focus {
             outline: 3px solid #3b82f6 !important;
